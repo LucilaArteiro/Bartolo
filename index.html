@@ -1,0 +1,1762 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Bartolo | Indumentaria femenina y masculina</title>
+
+    <meta
+      name="description"
+      content="Bartolo Indumentaria. Moda femenina y masculina en Rosario. Descubrí nuestras colecciones y novedades."
+    />
+
+    <meta name="theme-color" content="#191715" />
+
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Iconos -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- ======================================
+         TIENDA WEB
+    ======================================= -->
+
+    <div id="storeView">
+      <!-- Barra de anuncios -->
+
+      <div class="announcement-bar" id="announcementBar">
+        <p id="announcementText">
+          Moda para todos los días · Envíos disponibles
+        </p>
+      </div>
+
+      <!-- Encabezado -->
+
+      <header class="store-header">
+        <div class="header-container">
+          <button
+            class="icon-button mobile-menu-button"
+            id="openMobileMenu"
+            aria-label="Abrir menú"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <a href="#inicio" class="brand">
+            <span class="brand-name">Bartolo</span>
+            <span class="brand-subtitle">INDUMENTARIA</span>
+          </a>
+
+          <nav class="desktop-navigation">
+            <a href="#inicio">Inicio</a>
+            <a href="#catalogo" data-filter="mujer">Mujer</a>
+            <a href="#catalogo" data-filter="hombre">Hombre</a>
+            <a href="#novedades">Novedades</a>
+            <a href="#promociones">Promociones</a>
+            <a href="#contacto">Contacto</a>
+          </nav>
+
+          <div class="header-actions">
+            <button
+              class="icon-button"
+              id="openSearch"
+              aria-label="Buscar productos"
+            >
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <button
+              class="icon-button cart-button"
+              id="openCart"
+              aria-label="Abrir carrito"
+            >
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span id="cartCount">0</span>
+            </button>
+
+            <button class="admin-access-button" id="openAdmin">
+              <i class="fa-solid fa-user-gear"></i>
+              <span>Panel administrativo</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Menú móvil -->
+
+      <aside class="mobile-navigation" id="mobileNavigation" hidden>
+        <div class="drawer-header">
+          <h2>Bartolo</h2>
+
+          <button
+            id="closeMobileMenu"
+            class="icon-button"
+            aria-label="Cerrar menú"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <nav>
+          <a href="#inicio">Inicio</a>
+          <a href="#catalogo" data-filter="mujer">Mujer</a>
+          <a href="#catalogo" data-filter="hombre">Hombre</a>
+          <a href="#novedades">Novedades</a>
+          <a href="#promociones">Promociones</a>
+          <a href="#contacto">Contacto</a>
+
+          <button id="openAdminMobile">
+            <i class="fa-solid fa-user-gear"></i>
+            Panel administrativo
+          </button>
+        </nav>
+      </aside>
+
+      <!-- Buscador -->
+
+      <section class="search-panel" id="searchPanel" hidden>
+        <div class="search-container">
+          <i class="fa-solid fa-magnifying-glass"></i>
+
+          <input
+            type="search"
+            id="globalSearch"
+            placeholder="¿Qué estás buscando?"
+            aria-label="Buscar productos"
+          />
+
+          <button
+            id="closeSearch"
+            class="icon-button"
+            aria-label="Cerrar buscador"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      </section>
+
+      <main>
+        <!-- Portada principal -->
+
+        <section class="hero" id="inicio">
+          <div class="hero-image" id="heroImage"></div>
+          <div class="hero-overlay"></div>
+
+          <div class="hero-content">
+            <span class="eyebrow"> BARTOLO INDUMENTARIA </span>
+
+            <h1 id="heroTitle">
+              Tu estilo.<br />
+              Tu esencia.
+            </h1>
+
+            <p id="heroDescription">
+              Descubrí prendas que te acompañan todos los días. Calidad,
+              comodidad y estilo en un solo lugar.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#catalogo" class="button button-gold">
+                Descubrir colección
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+
+              <a href="#contacto" class="button button-outline">
+                Conocé nuestro local
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Beneficios -->
+
+        <section class="store-benefits">
+          <article class="benefit">
+            <i class="fa-solid fa-shirt"></i>
+            <div>
+              <h3>Calidad y estilo</h3>
+              <p>Prendas para cada ocasión</p>
+            </div>
+          </article>
+
+          <article class="benefit">
+            <i class="fa-solid fa-truck-fast"></i>
+            <div>
+              <h3>Envíos disponibles</h3>
+              <p>Consultanos por WhatsApp</p>
+            </div>
+          </article>
+
+          <article class="benefit">
+            <i class="fa-brands fa-whatsapp"></i>
+            <div>
+              <h3>Atención personalizada</h3>
+              <p>Estamos para asesorarte</p>
+            </div>
+          </article>
+
+          <article class="benefit">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h3>Rosario Norte</h3>
+              <p>Visitá nuestro local</p>
+            </div>
+          </article>
+        </section>
+
+        <!-- Categorías -->
+
+        <section class="section categories-section" id="categorias">
+          <div class="section-heading">
+            <span class="eyebrow">ENCONTRÁ TU ESTILO</span>
+            <h2>Explorá nuestras colecciones</h2>
+            <p>Elegí lo que mejor te representa.</p>
+          </div>
+
+          <div class="category-grid" id="storeCategoryGrid">
+            <!-- Categorías generadas desde JavaScript -->
+          </div>
+        </section>
+
+        <!-- Novedades -->
+
+        <section class="section new-arrivals-section" id="novedades">
+          <div class="section-heading">
+            <span class="eyebrow">RECIÉN LLEGADOS</span>
+            <h2>Novedades</h2>
+            <p>Descubrí las últimas incorporaciones.</p>
+          </div>
+
+          <div class="product-grid" id="newProductsGrid"></div>
+        </section>
+
+        <!-- Promociones -->
+
+        <section class="promotions-section" id="promociones">
+          <div class="promotion-content">
+            <span class="eyebrow">OPORTUNIDADES ESPECIALES</span>
+
+            <h2 id="promotionTitle">Renová tu estilo</h2>
+
+            <p id="promotionDescription">
+              Descubrí nuestras promociones y prendas seleccionadas.
+            </p>
+
+            <a href="#catalogo" class="button button-gold" id="promotionButton">
+              Ver promociones
+            </a>
+          </div>
+        </section>
+
+        <!-- Catálogo -->
+
+        <section class="section catalog-section" id="catalogo">
+          <div class="section-heading">
+            <span class="eyebrow">NUESTRA TIENDA</span>
+            <h2>Catálogo de productos</h2>
+            <p>Encontrá tus próximas prendas favoritas.</p>
+          </div>
+
+          <div class="catalog-toolbar">
+            <div class="catalog-filters" id="catalogFilters">
+              <button class="filter-button active" data-filter="todos">
+                Todos
+              </button>
+
+              <button class="filter-button" data-filter="mujer">Mujer</button>
+
+              <button class="filter-button" data-filter="hombre">Hombre</button>
+            </div>
+
+            <div class="catalog-controls">
+              <select id="categoryFilter" aria-label="Filtrar por categoría">
+                <option value="todos">Todas las categorías</option>
+              </select>
+
+              <select id="sortProducts" aria-label="Ordenar productos">
+                <option value="recent">Más recientes</option>
+                <option value="price-asc">Menor precio</option>
+                <option value="price-desc">Mayor precio</option>
+                <option value="name">Nombre A-Z</option>
+              </select>
+            </div>
+          </div>
+
+          <p class="results-count" id="resultsCount"></p>
+
+          <div class="product-grid" id="productsGrid">
+            <!-- Productos generados desde JavaScript -->
+          </div>
+
+          <div class="empty-state" id="emptyCatalog" hidden>
+            <i class="fa-solid fa-shirt"></i>
+            <h3>No encontramos productos</h3>
+            <p>Probá seleccionando otra categoría.</p>
+          </div>
+        </section>
+
+        <!-- Sobre nosotros -->
+
+        <section class="about-section" id="nosotros">
+          <div class="about-image" id="aboutImage"></div>
+
+          <div class="about-content">
+            <span class="eyebrow">NUESTRA ESENCIA</span>
+
+            <h2>Somos Bartolo</h2>
+
+            <p id="aboutDescription">
+              Te ayudamos a resolver tu día a día con la ropa más linda, calidad
+              y buen precio. Indumentaria para mujeres y hombres, pensada para
+              acompañarte en cada momento.
+            </p>
+
+            <a href="#contacto" class="button button-gold"> Conocenos </a>
+          </div>
+        </section>
+
+        <!-- Sucursales y contacto -->
+
+        <section class="section contact-section" id="contacto">
+          <div class="section-heading">
+            <span class="eyebrow">TE ESPERAMOS</span>
+            <h2>Visitá nuestro local</h2>
+            <p>Encontranos en Rosario Norte.</p>
+          </div>
+
+          <div class="branches-grid" id="storeBranches"></div>
+
+          <div class="contact-socials">
+            <a
+              href="https://wa.me/5493415719757"
+              id="storeWhatsapp"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button-whatsapp"
+            >
+              <i class="fa-brands fa-whatsapp"></i>
+              Escribinos por WhatsApp
+            </a>
+
+            <a
+              href="https://www.instagram.com/bartolo.ind/"
+              id="storeInstagram"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button-dark"
+            >
+              <i class="fa-brands fa-instagram"></i>
+              Seguinos en Instagram
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <!-- Pie de página -->
+
+      <footer class="store-footer">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <h2>Bartolo</h2>
+            <span>INDUMENTARIA</span>
+
+            <p>Moda, calidad y estilo para todos los días.</p>
+          </div>
+
+          <div class="footer-column">
+            <h3>Explorar</h3>
+
+            <a href="#inicio">Inicio</a>
+            <a href="#catalogo" data-filter="mujer">Mujer</a>
+            <a href="#catalogo" data-filter="hombre">Hombre</a>
+            <a href="#novedades">Novedades</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>Contacto</h3>
+
+            <p id="footerAddress">Bv. Rondeau 3378, Rosario</p>
+
+            <a
+              href="https://wa.me/5493415719757"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp
+            </a>
+
+            <a
+              href="https://www.instagram.com/bartolo.ind/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Instagram
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; <span id="currentYear">2026</span>
+            Bartolo Indumentaria.
+          </p>
+
+          <p>Desarrollo y diseño web · Lucila Studio</p>
+        </div>
+      </footer>
+
+      <!-- WhatsApp flotante -->
+
+      <a
+        href="https://wa.me/5493415719757"
+        class="floating-whatsapp"
+        id="floatingWhatsapp"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contactar por WhatsApp"
+      >
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+    </div>
+
+    <!-- ======================================
+         DETALLE DE PRODUCTO
+    ======================================= -->
+
+    <dialog class="product-modal" id="productModal">
+      <button
+        class="modal-close icon-button"
+        id="closeProductModal"
+        aria-label="Cerrar producto"
+      >
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="product-modal-grid">
+        <div class="product-gallery">
+          <img id="detailImage" alt="Fotografía del producto" />
+
+          <div class="product-thumbnails" id="detailThumbnails"></div>
+        </div>
+
+        <div class="product-information">
+          <span class="eyebrow" id="detailCategory"></span>
+
+          <h2 id="detailName"></h2>
+
+          <div class="detail-prices">
+            <span id="detailPrice"></span>
+            <del id="detailOldPrice"></del>
+          </div>
+
+          <p id="detailDescription"></p>
+
+          <div class="product-option">
+            <h3>Seleccioná un talle</h3>
+            <div class="size-options" id="detailSizes"></div>
+          </div>
+
+          <div class="product-option">
+            <h3>Seleccioná un color</h3>
+            <div class="color-options" id="detailColors"></div>
+          </div>
+
+          <p class="stock-information" id="detailStock"></p>
+
+          <div class="quantity-selector">
+            <button id="decreaseQuantity" aria-label="Disminuir cantidad">
+              −
+            </button>
+
+            <span id="detailQuantity">1</span>
+
+            <button id="increaseQuantity" aria-label="Aumentar cantidad">
+              +
+            </button>
+          </div>
+
+          <button class="button button-gold" id="addToCart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            Agregar al carrito
+          </button>
+
+          <button class="button button-outline-dark" id="askProduct">
+            <i class="fa-brands fa-whatsapp"></i>
+            Consultar por esta prenda
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- ======================================
+         CARRITO
+    ======================================= -->
+
+    <aside class="cart-drawer" id="cartDrawer" hidden>
+      <div class="drawer-header">
+        <h2>Mi carrito</h2>
+
+        <button class="icon-button" id="closeCart" aria-label="Cerrar carrito">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="cart-items" id="cartItems"></div>
+
+      <div class="empty-state" id="emptyCart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <h3>Tu carrito está vacío</h3>
+        <p>Agregá las prendas que más te gusten.</p>
+
+        <button class="button button-dark" id="continueShopping">
+          Seguir explorando
+        </button>
+      </div>
+
+      <div class="cart-summary" id="cartSummary" hidden>
+        <div class="cart-total">
+          <span>Subtotal</span>
+          <strong id="cartTotal">$0</strong>
+        </div>
+
+        <p>Los medios de pago y el envío se coordinan por WhatsApp.</p>
+
+        <button class="button button-whatsapp" id="checkoutWhatsapp">
+          <i class="fa-brands fa-whatsapp"></i>
+          Enviar pedido por WhatsApp
+        </button>
+
+        <button class="text-button" id="clearCart">Vaciar carrito</button>
+      </div>
+    </aside>
+
+    <!-- ======================================
+         PANEL ADMINISTRATIVO
+    ======================================= -->
+
+    <div class="admin-layout" id="adminView" hidden>
+      <!-- Menú lateral -->
+
+      <aside class="admin-sidebar" id="adminSidebar">
+        <div class="admin-brand">
+          <span class="brand-name">Bartolo</span>
+          <span class="brand-subtitle">INDUMENTARIA</span>
+
+          <p>Panel administrativo</p>
+
+          <button
+            class="icon-button"
+            id="closeAdminMenu"
+            aria-label="Cerrar menú administrativo"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <nav class="admin-navigation">
+          <span class="menu-label">GENERAL</span>
+
+          <button class="admin-nav-button active" data-section="dashboard">
+            <i class="fa-solid fa-house"></i>
+            Inicio
+          </button>
+
+          <span class="menu-label">PRODUCTOS</span>
+
+          <button class="admin-nav-button" data-section="add-product">
+            <i class="fa-solid fa-circle-plus"></i>
+            Agregar productos
+          </button>
+
+          <button class="admin-nav-button" data-section="published">
+            <i class="fa-solid fa-box-open"></i>
+            Productos publicados
+
+            <span class="nav-counter" id="navPublishedCount">0</span>
+          </button>
+
+          <button class="admin-nav-button" data-section="drafts">
+            <i class="fa-regular fa-file-lines"></i>
+            Borradores
+
+            <span class="nav-counter" id="navDraftCount">0</span>
+          </button>
+
+          <button class="admin-nav-button" data-section="categories">
+            <i class="fa-solid fa-layer-group"></i>
+            Categorías
+          </button>
+
+          <button class="admin-nav-button" data-section="stock">
+            <i class="fa-solid fa-boxes-stacked"></i>
+            Control de stock
+          </button>
+
+          <span class="menu-label">TIENDA WEB</span>
+
+          <button class="admin-nav-button" data-section="promotions">
+            <i class="fa-solid fa-tags"></i>
+            Promociones
+          </button>
+
+          <button class="admin-nav-button" data-section="customize">
+            <i class="fa-solid fa-palette"></i>
+            Personalizar tienda
+          </button>
+
+          <button class="admin-nav-button" data-section="branches">
+            <i class="fa-solid fa-store"></i>
+            Sucursales
+          </button>
+
+          <span class="menu-label">AJUSTES</span>
+
+          <button class="admin-nav-button" data-section="settings">
+            <i class="fa-solid fa-gear"></i>
+            Configuración
+          </button>
+        </nav>
+
+        <div class="admin-sidebar-footer">
+          <button class="admin-nav-button" id="backToStore">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            Volver a la tienda
+          </button>
+
+          <button class="admin-nav-button" id="logoutAdmin">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Cerrar sesión
+          </button>
+        </div>
+      </aside>
+
+      <!-- Contenido administrativo -->
+
+      <div class="admin-main">
+        <header class="admin-header">
+          <div class="admin-header-left">
+            <button
+              class="icon-button"
+              id="toggleAdminMenu"
+              aria-label="Abrir menú administrativo"
+            >
+              <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div>
+              <span>Panel administrativo</span>
+              <h2 id="adminPageTitle">Inicio</h2>
+            </div>
+          </div>
+
+          <div class="admin-header-right">
+            <button class="button button-outline-dark" id="previewStore">
+              <i class="fa-solid fa-eye"></i>
+              Ver tienda
+            </button>
+
+            <div class="admin-profile">
+              <div class="profile-avatar">B</div>
+
+              <div>
+                <strong>Bartolo</strong>
+                <small>Administrador</small>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <div class="admin-demo-notice">
+          <i class="fa-solid fa-circle-info"></i>
+
+          <p>
+            Estás explorando una maqueta demostrativa. Los cambios se guardan en
+            este navegador.
+          </p>
+        </div>
+
+        <main class="admin-content">
+          <!-- =========================
+                     INICIO
+                ========================== -->
+
+          <section class="admin-section active" id="section-dashboard">
+            <div class="dashboard-welcome">
+              <div>
+                <span class="eyebrow"> TU NEGOCIO, EN UN SOLO LUGAR </span>
+
+                <h1>¡Bienvenidos, Bartolo!</h1>
+
+                <p>
+                  Administrá tus productos, stock y tienda web de manera
+                  sencilla.
+                </p>
+              </div>
+
+              <button class="button button-gold" data-go="add-product">
+                <i class="fa-solid fa-plus"></i>
+                Nuevo producto
+              </button>
+            </div>
+
+            <!-- Estadísticas -->
+
+            <div class="dashboard-stats">
+              <article class="stat-card">
+                <div class="stat-icon">
+                  <i class="fa-solid fa-box-open"></i>
+                </div>
+
+                <p>Productos publicados</p>
+                <strong id="statPublished">0</strong>
+
+                <button data-go="published">Ver productos</button>
+              </article>
+
+              <article class="stat-card">
+                <div class="stat-icon">
+                  <i class="fa-regular fa-file-lines"></i>
+                </div>
+
+                <p>Borradores</p>
+                <strong id="statDrafts">0</strong>
+
+                <button data-go="drafts">Ver borradores</button>
+              </article>
+
+              <article class="stat-card">
+                <div class="stat-icon">
+                  <i class="fa-solid fa-layer-group"></i>
+                </div>
+
+                <p>Categorías</p>
+                <strong id="statCategories">0</strong>
+
+                <button data-go="categories">Administrar</button>
+              </article>
+
+              <article class="stat-card">
+                <div class="stat-icon warning">
+                  <i class="fa-solid fa-triangle-exclamation"></i>
+                </div>
+
+                <p>Stock bajo</p>
+                <strong id="statLowStock">0</strong>
+
+                <button data-go="stock">Revisar stock</button>
+              </article>
+            </div>
+
+            <!-- Productos recientes -->
+
+            <div class="admin-card">
+              <div class="card-heading">
+                <div>
+                  <h2>Productos recientes</h2>
+                  <p>Últimas incorporaciones al catálogo.</p>
+                </div>
+
+                <button class="text-button" data-go="published">
+                  Ver todos
+                </button>
+              </div>
+
+              <div id="recentProducts"></div>
+            </div>
+
+            <!-- Alertas -->
+
+            <div class="admin-card">
+              <div class="card-heading">
+                <div>
+                  <h2>Alertas de stock</h2>
+                  <p>Productos que necesitan atención.</p>
+                </div>
+              </div>
+
+              <div id="dashboardStockAlerts"></div>
+            </div>
+
+            <!-- Accesos rápidos -->
+
+            <div class="admin-section-heading">
+              <h2>Administrá tu tienda web</h2>
+
+              <p>Personalizá la experiencia de tus clientes.</p>
+            </div>
+
+            <div class="quick-actions-grid">
+              <button class="quick-action-card" data-go="promotions">
+                <i class="fa-solid fa-tags"></i>
+                <h3>Promociones</h3>
+                <p>Creá descuentos y ofertas especiales.</p>
+              </button>
+
+              <button class="quick-action-card" data-go="customize">
+                <i class="fa-solid fa-palette"></i>
+                <h3>Personalizar tienda</h3>
+                <p>Modificá la portada, imágenes y textos.</p>
+              </button>
+
+              <button class="quick-action-card" data-go="branches">
+                <i class="fa-solid fa-store"></i>
+                <h3>Sucursales</h3>
+                <p>Actualizá direcciones y horarios.</p>
+              </button>
+
+              <button class="quick-action-card" data-go="settings">
+                <i class="fa-solid fa-gear"></i>
+                <h3>Configuración</h3>
+                <p>Administrá los datos de tu negocio.</p>
+              </button>
+            </div>
+          </section>
+
+          <!-- =========================
+                     AGREGAR PRODUCTOS
+                ========================== -->
+
+          <section class="admin-section" id="section-add-product" hidden>
+            <div class="admin-section-heading">
+              <h1 id="productFormTitle">Agregar producto</h1>
+
+              <p>
+                Completá la información de la prenda para incorporarla al
+                catálogo.
+              </p>
+            </div>
+
+            <form id="productForm">
+              <input type="hidden" id="editingProductId" />
+
+              <div class="admin-form-grid">
+                <div class="admin-form-main">
+                  <div class="admin-card">
+                    <h2>Información general</h2>
+
+                    <div class="form-group">
+                      <label for="productName"> Nombre del producto * </label>
+
+                      <input
+                        type="text"
+                        id="productName"
+                        placeholder="Ej.: Camisa de lino"
+                        required
+                      />
+                    </div>
+
+                    <div class="form-group">
+                      <label for="productDescription"> Descripción </label>
+
+                      <textarea
+                        id="productDescription"
+                        rows="5"
+                        placeholder="Material, características y detalles de la prenda"
+                      ></textarea>
+                    </div>
+
+                    <div class="form-row">
+                      <div class="form-group">
+                        <label for="productGender"> Colección * </label>
+
+                        <select id="productGender" required>
+                          <option value="">Seleccionar</option>
+                          <option value="mujer">Mujer</option>
+                          <option value="hombre">Hombre</option>
+                          <option value="unisex">Unisex</option>
+                        </select>
+                      </div>
+
+                      <div class="form-group">
+                        <label for="productCategory"> Categoría * </label>
+
+                        <select id="productCategory" required>
+                          <option value="">Seleccionar</option>
+                        </select>
+                      </div>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="productSku"> Código de producto (SKU) </label>
+
+                      <input
+                        type="text"
+                        id="productSku"
+                        placeholder="Ej.: BAR-001"
+                      />
+                    </div>
+                  </div>
+
+                  <!-- Fotografías -->
+
+                  <div class="admin-card">
+                    <h2>Fotografías del producto</h2>
+
+                    <p>Podés agregar hasta cuatro imágenes.</p>
+
+                    <label class="upload-area" for="productImages">
+                      <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                      <strong>Seleccionar imágenes</strong>
+
+                      <span>JPG, PNG o WEBP</span>
+                    </label>
+
+                    <input
+                      type="file"
+                      id="productImages"
+                      accept="image/jpeg,image/png,image/webp"
+                      multiple
+                      hidden
+                    />
+
+                    <div
+                      class="image-preview-grid"
+                      id="productImagePreviews"
+                    ></div>
+                  </div>
+
+                  <!-- Variantes -->
+
+                  <div class="admin-card">
+                    <h2>Talles, colores y stock</h2>
+
+                    <p>Configurá la disponibilidad de cada combinación.</p>
+
+                    <div class="form-row">
+                      <div class="form-group">
+                        <label for="variantSize">Talle</label>
+
+                        <input
+                          type="text"
+                          id="variantSize"
+                          placeholder="Ej.: M"
+                        />
+                      </div>
+
+                      <div class="form-group">
+                        <label for="variantColor">Color</label>
+
+                        <input
+                          type="text"
+                          id="variantColor"
+                          placeholder="Ej.: Negro"
+                        />
+                      </div>
+
+                      <div class="form-group">
+                        <label for="variantColorHex"> Muestra de color </label>
+
+                        <input
+                          type="color"
+                          id="variantColorHex"
+                          value="#191715"
+                        />
+                      </div>
+
+                      <div class="form-group">
+                        <label for="variantStock">Stock</label>
+
+                        <input
+                          type="number"
+                          id="variantStock"
+                          min="0"
+                          step="1"
+                          value="0"
+                        />
+                      </div>
+                    </div>
+
+                    <button
+                      type="button"
+                      class="button button-dark"
+                      id="addVariant"
+                    >
+                      <i class="fa-solid fa-plus"></i>
+                      Agregar variante
+                    </button>
+
+                    <div class="table-container">
+                      <table class="admin-table">
+                        <thead>
+                          <tr>
+                            <th>Talle</th>
+                            <th>Color</th>
+                            <th>Stock</th>
+                            <th>Eliminar</th>
+                          </tr>
+                        </thead>
+
+                        <tbody id="variantsTable"></tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="admin-form-side">
+                  <!-- Precios -->
+
+                  <div class="admin-card">
+                    <h2>Precios</h2>
+
+                    <div class="form-group">
+                      <label for="productPrice"> Precio de venta * </label>
+
+                      <input
+                        type="number"
+                        id="productPrice"
+                        min="0"
+                        step="0.01"
+                        placeholder="0"
+                        required
+                      />
+                    </div>
+
+                    <div class="form-group">
+                      <label for="productSalePrice"> Precio promocional </label>
+
+                      <input
+                        type="number"
+                        id="productSalePrice"
+                        min="0"
+                        step="0.01"
+                        placeholder="Opcional"
+                      />
+                    </div>
+                  </div>
+
+                  <!-- Visibilidad -->
+
+                  <div class="admin-card">
+                    <h2>Visibilidad</h2>
+
+                    <label class="checkbox-field">
+                      <input type="checkbox" id="productFeatured" />
+
+                      Producto destacado
+                    </label>
+
+                    <label class="checkbox-field">
+                      <input type="checkbox" id="productNew" />
+
+                      Mostrar en novedades
+                    </label>
+                  </div>
+
+                  <!-- Guardar -->
+
+                  <div class="admin-card">
+                    <h2>Publicación</h2>
+
+                    <button
+                      type="submit"
+                      class="button button-gold"
+                      id="publishProduct"
+                    >
+                      <i class="fa-solid fa-check"></i>
+                      Publicar producto
+                    </button>
+
+                    <button
+                      type="button"
+                      class="button button-outline-dark"
+                      id="saveDraft"
+                    >
+                      Guardar borrador
+                    </button>
+
+                    <button
+                      type="button"
+                      class="text-button"
+                      id="cancelProduct"
+                    >
+                      Cancelar
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </section>
+
+          <!-- =========================
+                     PRODUCTOS PUBLICADOS
+                ========================== -->
+
+          <section class="admin-section" id="section-published" hidden>
+            <div class="admin-section-heading heading-actions">
+              <div>
+                <h1>Productos publicados</h1>
+                <p>Administrá los productos visibles en tu tienda.</p>
+              </div>
+
+              <button class="button button-gold" data-go="add-product">
+                <i class="fa-solid fa-plus"></i>
+                Agregar producto
+              </button>
+            </div>
+
+            <div class="admin-card">
+              <div class="admin-toolbar">
+                <input
+                  type="search"
+                  id="publishedSearch"
+                  placeholder="Buscar producto..."
+                />
+
+                <select id="publishedCategoryFilter">
+                  <option value="todos">Todas las categorías</option>
+                </select>
+              </div>
+
+              <div class="admin-product-list" id="publishedProducts"></div>
+            </div>
+          </section>
+
+          <!-- =========================
+                     BORRADORES
+                ========================== -->
+
+          <section class="admin-section" id="section-drafts" hidden>
+            <div class="admin-section-heading">
+              <h1>Borradores</h1>
+
+              <p>
+                Continuá editando los productos que todavía no están publicados.
+              </p>
+            </div>
+
+            <div class="admin-card">
+              <div class="admin-toolbar">
+                <input
+                  type="search"
+                  id="draftSearch"
+                  placeholder="Buscar borrador..."
+                />
+              </div>
+
+              <div class="admin-product-list" id="draftProducts"></div>
+            </div>
+          </section>
+
+          <!-- =========================
+                     CATEGORÍAS
+                ========================== -->
+
+          <section class="admin-section" id="section-categories" hidden>
+            <div class="admin-section-heading">
+              <h1>Categorías</h1>
+
+              <p>Creá, editá y organizá las categorías de tu tienda.</p>
+            </div>
+
+            <div class="admin-form-grid">
+              <div class="admin-card">
+                <h2 id="categoryFormTitle">Nueva categoría</h2>
+
+                <form id="categoryForm">
+                  <input type="hidden" id="editingCategoryId" />
+
+                  <div class="form-group">
+                    <label for="categoryName"> Nombre * </label>
+
+                    <input
+                      type="text"
+                      id="categoryName"
+                      placeholder="Ej.: Remeras"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="categoryGender"> Colección </label>
+
+                    <select id="categoryGender">
+                      <option value="mujer">Mujer</option>
+                      <option value="hombre">Hombre</option>
+                      <option value="unisex">Unisex</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="categoryDescription"> Descripción </label>
+
+                    <textarea id="categoryDescription" rows="3"></textarea>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="categoryImage"> Imagen de categoría </label>
+
+                    <input type="file" id="categoryImage" accept="image/*" />
+
+                    <div id="categoryImagePreview"></div>
+                  </div>
+
+                  <label class="checkbox-field">
+                    <input type="checkbox" id="categoryVisible" checked />
+
+                    Mostrar en la tienda
+                  </label>
+
+                  <button type="submit" class="button button-gold">
+                    Guardar categoría
+                  </button>
+
+                  <button
+                    type="button"
+                    class="text-button"
+                    id="cancelCategoryEdit"
+                  >
+                    Cancelar
+                  </button>
+                </form>
+              </div>
+
+              <div class="admin-card">
+                <h2>Categorías existentes</h2>
+
+                <div id="adminCategoriesList"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- =========================
+                     CONTROL DE STOCK
+                ========================== -->
+
+          <section class="admin-section" id="section-stock" hidden>
+            <div class="admin-section-heading">
+              <h1>Control de stock</h1>
+
+              <p>
+                Consultá y actualizá la disponibilidad de cada producto, talle y
+                color.
+              </p>
+            </div>
+
+            <div class="dashboard-stats stock-stats">
+              <article class="stat-card">
+                <p>Unidades disponibles</p>
+                <strong id="totalStockUnits">0</strong>
+              </article>
+
+              <article class="stat-card">
+                <p>Stock bajo</p>
+                <strong id="lowStockCount">0</strong>
+              </article>
+
+              <article class="stat-card">
+                <p>Sin stock</p>
+                <strong id="outOfStockCount">0</strong>
+              </article>
+            </div>
+
+            <div class="admin-card">
+              <div class="admin-toolbar">
+                <input
+                  type="search"
+                  id="stockSearch"
+                  placeholder="Buscar producto..."
+                />
+
+                <select id="stockFilter">
+                  <option value="todos">Todo el stock</option>
+                  <option value="available">Disponible</option>
+                  <option value="low">Stock bajo</option>
+                  <option value="empty">Sin stock</option>
+                </select>
+              </div>
+
+              <div class="table-container">
+                <table class="admin-table">
+                  <thead>
+                    <tr>
+                      <th>Producto</th>
+                      <th>Talle</th>
+                      <th>Color</th>
+                      <th>Stock</th>
+                      <th>Estado</th>
+                      <th>Actualizar</th>
+                    </tr>
+                  </thead>
+
+                  <tbody id="stockTable"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <!-- =========================
+                     PROMOCIONES
+                ========================== -->
+
+          <section class="admin-section" id="section-promotions" hidden>
+            <div class="admin-section-heading">
+              <h1>Promociones</h1>
+
+              <p>Creá ofertas y anuncios para destacar en la tienda.</p>
+            </div>
+
+            <div class="admin-form-grid">
+              <div class="admin-card">
+                <h2 id="promotionFormTitle">Crear promoción</h2>
+
+                <form id="promotionForm">
+                  <input type="hidden" id="editingPromotionId" />
+
+                  <div class="form-group">
+                    <label for="promoName"> Título de la promoción * </label>
+
+                    <input
+                      type="text"
+                      id="promoName"
+                      placeholder="Ej.: Sale de temporada"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="promoDescription"> Descripción </label>
+
+                    <textarea id="promoDescription" rows="4"></textarea>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="promoDiscount"> Descuento porcentual </label>
+
+                    <input
+                      type="number"
+                      id="promoDiscount"
+                      min="0"
+                      max="100"
+                      value="0"
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="promoCategory"> Aplicar a </label>
+
+                    <select id="promoCategory">
+                      <option value="todos">Todos los productos</option>
+                    </select>
+                  </div>
+
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="promoStart">Inicio</label>
+                      <input type="date" id="promoStart" />
+                    </div>
+
+                    <div class="form-group">
+                      <label for="promoEnd">Finalización</label>
+                      <input type="date" id="promoEnd" />
+                    </div>
+                  </div>
+
+                  <label class="checkbox-field">
+                    <input type="checkbox" id="promoActive" checked />
+
+                    Promoción activa
+                  </label>
+
+                  <button type="submit" class="button button-gold">
+                    Guardar promoción
+                  </button>
+                </form>
+              </div>
+
+              <div class="admin-card">
+                <h2>Mis promociones</h2>
+
+                <div id="promotionsList"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- =========================
+                     PERSONALIZAR TIENDA
+                ========================== -->
+
+          <section class="admin-section" id="section-customize" hidden>
+            <div class="admin-section-heading">
+              <h1>Personalizar tienda</h1>
+
+              <p>
+                Modificá las imágenes, textos y presentación de tu página web.
+              </p>
+            </div>
+
+            <form id="customizeForm">
+              <div class="admin-card">
+                <h2>Portada principal</h2>
+
+                <div class="form-group">
+                  <label for="customHeroTitle"> Título principal </label>
+
+                  <input type="text" id="customHeroTitle" />
+                </div>
+
+                <div class="form-group">
+                  <label for="customHeroDescription"> Descripción </label>
+
+                  <textarea id="customHeroDescription" rows="4"></textarea>
+                </div>
+
+                <div class="form-group">
+                  <label for="customHeroImage"> Imagen de portada </label>
+
+                  <input type="file" id="customHeroImage" accept="image/*" />
+
+                  <div id="heroImagePreview"></div>
+                </div>
+              </div>
+
+              <div class="admin-card">
+                <h2>Barra de anuncios</h2>
+
+                <label class="checkbox-field">
+                  <input type="checkbox" id="customAnnouncementActive" />
+
+                  Mostrar barra de anuncios
+                </label>
+
+                <div class="form-group">
+                  <label for="customAnnouncement"> Texto del anuncio </label>
+
+                  <input type="text" id="customAnnouncement" />
+                </div>
+              </div>
+
+              <div class="admin-card">
+                <h2>Sobre nosotros</h2>
+
+                <div class="form-group">
+                  <label for="customAbout"> Descripción del negocio </label>
+
+                  <textarea id="customAbout" rows="5"></textarea>
+                </div>
+
+                <div class="form-group">
+                  <label for="customAboutImage"> Imagen del negocio </label>
+
+                  <input type="file" id="customAboutImage" accept="image/*" />
+
+                  <div id="aboutImagePreview"></div>
+                </div>
+              </div>
+
+              <div class="admin-card">
+                <h2>Identidad visual</h2>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="customPrimaryColor"> Color principal </label>
+
+                    <input
+                      type="color"
+                      id="customPrimaryColor"
+                      value="#191715"
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="customAccentColor"> Color de acento </label>
+
+                    <input
+                      type="color"
+                      id="customAccentColor"
+                      value="#c9a15b"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="button button-gold">
+                  <i class="fa-solid fa-floppy-disk"></i>
+                  Guardar cambios
+                </button>
+
+                <button
+                  type="button"
+                  class="button button-outline-dark"
+                  id="resetCustomization"
+                >
+                  Restaurar diseño original
+                </button>
+              </div>
+            </form>
+          </section>
+
+          <!-- =========================
+                     SUCURSALES
+                ========================== -->
+
+          <section class="admin-section" id="section-branches" hidden>
+            <div class="admin-section-heading">
+              <h1>Sucursales</h1>
+
+              <p>Administrá la información de tus locales físicos.</p>
+            </div>
+
+            <div class="admin-form-grid">
+              <div class="admin-card">
+                <h2 id="branchFormTitle">Agregar sucursal</h2>
+
+                <form id="branchForm">
+                  <input type="hidden" id="editingBranchId" />
+
+                  <div class="form-group">
+                    <label for="branchName"> Nombre de la sucursal * </label>
+
+                    <input
+                      type="text"
+                      id="branchName"
+                      placeholder="Ej.: Rosario Norte"
+                      required
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="branchAddress"> Dirección * </label>
+
+                    <input type="text" id="branchAddress" required />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="branchCity"> Ciudad </label>
+
+                    <input type="text" id="branchCity" />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="branchHours"> Horarios de atención </label>
+
+                    <textarea id="branchHours" rows="3"></textarea>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="branchPhone"> Teléfono </label>
+
+                    <input type="tel" id="branchPhone" />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="branchMap"> Enlace de Google Maps </label>
+
+                    <input type="url" id="branchMap" />
+                  </div>
+
+                  <label class="checkbox-field">
+                    <input type="checkbox" id="branchVisible" checked />
+
+                    Mostrar en la tienda
+                  </label>
+
+                  <button type="submit" class="button button-gold">
+                    Guardar sucursal
+                  </button>
+
+                  <button
+                    type="button"
+                    class="text-button"
+                    id="cancelBranchEdit"
+                  >
+                    Cancelar
+                  </button>
+                </form>
+              </div>
+
+              <div class="admin-card">
+                <h2>Mis sucursales</h2>
+
+                <div id="branchesList"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- =========================
+                     CONFIGURACIÓN
+                ========================== -->
+
+          <section class="admin-section" id="section-settings" hidden>
+            <div class="admin-section-heading">
+              <h1>Configuración</h1>
+
+              <p>
+                Administrá los datos generales y las preferencias de tu tienda.
+              </p>
+            </div>
+
+            <form id="settingsForm">
+              <div class="admin-card">
+                <h2>Información del negocio</h2>
+
+                <div class="form-group">
+                  <label for="settingsStoreName"> Nombre comercial </label>
+
+                  <input
+                    type="text"
+                    id="settingsStoreName"
+                    value="Bartolo Indumentaria"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="settingsEmail"> Correo electrónico </label>
+
+                  <input type="email" id="settingsEmail" />
+                </div>
+
+                <div class="form-group">
+                  <label for="settingsWhatsapp"> Número de WhatsApp </label>
+
+                  <input
+                    type="tel"
+                    id="settingsWhatsapp"
+                    value="5493415719757"
+                  />
+
+                  <small>
+                    Ingresá el código de país y área, sin espacios ni símbolos.
+                  </small>
+                </div>
+
+                <div class="form-group">
+                  <label for="settingsInstagram"> Instagram </label>
+
+                  <input
+                    type="url"
+                    id="settingsInstagram"
+                    value="https://www.instagram.com/bartolo.ind/"
+                  />
+                </div>
+              </div>
+
+              <div class="admin-card">
+                <h2>Preferencias de la tienda</h2>
+
+                <div class="form-group">
+                  <label for="settingsCurrency"> Moneda </label>
+
+                  <select id="settingsCurrency">
+                    <option value="ARS">Peso argentino (ARS)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="settingsStockAlert"> Alerta de stock bajo </label>
+
+                  <input
+                    type="number"
+                    id="settingsStockAlert"
+                    min="1"
+                    step="1"
+                    value="3"
+                  />
+                </div>
+
+                <label class="checkbox-field">
+                  <input type="checkbox" id="settingsShowPrices" checked />
+
+                  Mostrar precios en la tienda
+                </label>
+
+                <label class="checkbox-field">
+                  <input type="checkbox" id="settingsShowOutOfStock" checked />
+
+                  Mostrar productos sin stock
+                </label>
+
+                <label class="checkbox-field">
+                  <input type="checkbox" id="settingsCartEnabled" checked />
+
+                  Habilitar carrito de compras
+                </label>
+              </div>
+
+              <button type="submit" class="button button-gold">
+                <i class="fa-solid fa-floppy-disk"></i>
+                Guardar configuración
+              </button>
+            </form>
+
+            <div class="admin-card demo-settings">
+              <h2>Configuración de la maqueta</h2>
+
+              <p>
+                Podés restaurar los datos originales para volver a probar la
+                demostración.
+              </p>
+
+              <button class="button button-danger" id="resetDemo">
+                <i class="fa-solid fa-rotate-left"></i>
+                Restaurar maqueta
+              </button>
+            </div>
+          </section>
+        </main>
+
+        <footer class="admin-footer">
+          <p>Bartolo Indumentaria · Panel administrativo</p>
+
+          <p>Desarrollado por Lucila Studio</p>
+        </footer>
+      </div>
+    </div>
+
+    <!-- ======================================
+         MODAL DE CONFIRMACIÓN
+    ======================================= -->
+
+    <dialog class="confirmation-modal" id="confirmationModal">
+      <div class="confirmation-icon">
+        <i class="fa-solid fa-triangle-exclamation"></i>
+      </div>
+
+      <h2 id="confirmationTitle">Confirmar acción</h2>
+
+      <p id="confirmationMessage">¿Estás seguro de realizar esta acción?</p>
+
+      <div class="modal-actions">
+        <button class="button button-outline-dark" id="cancelConfirmation">
+          Cancelar
+        </button>
+
+        <button class="button button-danger" id="acceptConfirmation">
+          Confirmar
+        </button>
+      </div>
+    </dialog>
+
+    <!-- Notificaciones -->
+
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <!-- Fondo para menús y carrito -->
+
+    <div class="page-overlay" id="pageOverlay" hidden></div>
+
+    <!-- JavaScript -->
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
